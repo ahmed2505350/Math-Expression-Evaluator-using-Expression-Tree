@@ -1,6 +1,8 @@
+Math Expression Evaluator using Expression Tree using Data Structures with c++
+
 Educational Mathematics and Expression Evaluation
 
-Scenario: A university student learning how mathematical expressions are evaluated
+Usage Case Scenario: A university student learning how mathematical expressions are evaluated
 
 1. Who are the users?
 
