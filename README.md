@@ -1,5 +1,7 @@
 Educational Mathematics and Expression Evaluation
+
 Scenario: A university student learning how mathematical expressions are evaluated
+
 1. Who are the users?
 
 The primary users are university students studying computer science, mathematics, or programming. Mathematics instructors can also use the project as a teaching tool to demonstrate how computers process mathematical expressions.
